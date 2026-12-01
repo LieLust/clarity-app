@@ -26,8 +26,12 @@ export default async function handler(req, res) {
       code,
     }),
   });
-  const { access_token: token } = await tokenRes.json();
-  if (!token) return res.status(401).send('Échec de l’authentification GitHub');
+  const tokenData = await tokenRes.json();
+  const token = tokenData.access_token;
+  if (!token) {
+    // Diagnostic : message d'erreur GitHub (ne contient pas le secret).
+    return res.status(401).send('Échec de l’authentification GitHub : ' + (tokenData.error_description || tokenData.error || tokenRes.status));
+  }
 
   const userRes = await fetch('https://api.github.com/user', {
     headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json' },
