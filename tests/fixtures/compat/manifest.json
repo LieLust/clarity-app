@@ -1,0 +1,90 @@
+{
+  "base-01-table.base": {
+    "bytes": 89,
+    "sha256": "bac9ed9b706a01733c99f6d7ba635576980fc95fcd713fe46b39858d5b00d974"
+  },
+  "base-02-list-unknown.base": {
+    "bytes": 57,
+    "sha256": "1cc83845e59bf7ac6d7ede7c228748d2092ec135e922edeb5efaa502c04dcb8a"
+  },
+  "base-03-cards-order.base": {
+    "bytes": 89,
+    "sha256": "d90171f60e80c3aba96657d893ffcc45ba749e7d1c249daf5214208340162db6"
+  },
+  "base-04-kanban.base": {
+    "bytes": 82,
+    "sha256": "a4f7e6af8f55112075b5ed1cc2458ab93275d5c9f65700a7d1e6b69cb730fa6f"
+  },
+  "base-05-map-readonly.base": {
+    "bytes": 73,
+    "sha256": "5d4ca13dddd7ff32952ca2864d2d9fc652aa5dbc19e5879802320bacc73e0565"
+  },
+  "base-06-sort-limit.base": {
+    "bytes": 112,
+    "sha256": "f23425f3726450a74e529ff53f6e892ab00bd568307b206a1b0ea3f5a10070f3"
+  },
+  "base-07-or-not.base": {
+    "bytes": 137,
+    "sha256": "21e6211d73768f44ff5f62745447e5701a0e482b217a2ba9e8940ca5b4492f8c"
+  },
+  "base-08-formulas.base": {
+    "bytes": 89,
+    "sha256": "ce40c83ca9afa1dd9a2c5658106a7e8d1d7f44b31829320ce8d8dd027a4622f1"
+  },
+  "base-09-summaries.base": {
+    "bytes": 74,
+    "sha256": "368b36a4a7e465728a393bc614ed2fafa06fe6a90813775cbe2d8097eaa22aab"
+  },
+  "base-10-unknown-nested.base": {
+    "bytes": 90,
+    "sha256": "80569935b94c03221888e0e00ce2b067aae87011132b85f69bd8e6995754e7fb"
+  },
+  "base-11-empty-views.base": {
+    "bytes": 10,
+    "sha256": "96f38c29a06a779a354059c40c74130771b33df5743d2e3c18f9ce1851a17f26"
+  },
+  "canvas-01-minimal.canvas": {
+    "bytes": 96,
+    "sha256": "93375df5d260c8539180d2553872f92076755f6daea574057ba46f1a861e0b1d"
+  },
+  "canvas-02-file-link.canvas": {
+    "bytes": 211,
+    "sha256": "ab1f610a0967ce9ca286cd982d469202e1a088953d4cb2bd4ff30cf29dd56b66"
+  },
+  "canvas-03-edge-label.canvas": {
+    "bytes": 239,
+    "sha256": "e93210f4df28dffa4a49cc09e772e12f70e43c3d8730a71b2866746cae444cf1"
+  },
+  "canvas-04-group.canvas": {
+    "bytes": 102,
+    "sha256": "8f7e6a038f9c8227f05661d268b04e937b93a2da1cb42ddf1fa3d43c660f1005"
+  },
+  "canvas-05-unknown-fields.canvas": {
+    "bytes": 131,
+    "sha256": "0c7acf17d149fce51c0ccb27210e9ba4752fa8b9be659dbc42d05817ead6cd27"
+  },
+  "canvas-06-many-nodes.canvas": {
+    "bytes": 3908,
+    "sha256": "59f0e361a9ac21713e25dd189921d6ad91b0dbd818ae639fbe520879aa2bb548"
+  },
+  "canvas-07-unicode.canvas": {
+    "bytes": 119,
+    "sha256": "5ad097f2eaaf51a71a638be93baeb3e0c971d2f68432bce049e3fbd9ff7ba4a8"
+  },
+  "canvas-08-negative.canvas": {
+    "bytes": 102,
+    "sha256": "b69a1b8b3c3314783fc951b564ad4f69098b70b499498f14452b6395257591bb"
+  },
+  "canvas-09-sides.canvas": {
+    "bytes": 263,
+    "sha256": "f6af78a1f17070687ecca696266b28ef3fdabf6877961929dc7857f5885a9de3"
+  },
+  "canvas-10-empty.canvas": {
+    "bytes": 24,
+    "sha256": "abbbfb47098474bd0d478558b8155778186e01016ee5127395ad1c5a2d3dbfb3"
+  },
+  "canvas-11-color.canvas": {
+    "bytes": 108,
+    "sha256": "f983af66c05ebc2b9759b30f76f640fa25a704ac599300da9ae633d7f4ce12d6"
+  }
+}

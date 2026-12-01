@@ -1,0 +1,5 @@
+formulas:
+  days: 'if(file.hasTag("x"), 1, 0)'
+views:
+  - type: table
+    name: Formules

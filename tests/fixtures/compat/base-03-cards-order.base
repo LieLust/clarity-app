@@ -1,0 +1,6 @@
+views:
+  - type: cards
+    name: Cartes
+    order:
+      - file.name
+      - note.status

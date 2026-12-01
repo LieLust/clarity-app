@@ -1,0 +1,4 @@
+views:
+  - type: list
+    name: Liste
+    x-custom: keep

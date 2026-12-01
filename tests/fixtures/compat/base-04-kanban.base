@@ -1,0 +1,5 @@
+views:
+  - type: kanban
+    name: Kanban
+    groupBy:
+      property: note.status

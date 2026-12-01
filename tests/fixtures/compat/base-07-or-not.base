@@ -1,0 +1,8 @@
+views:
+  - type: table
+    name: Logique
+    filters:
+      or:
+        - file.hasTag("a")
+        - not:
+            - file.hasTag("b")

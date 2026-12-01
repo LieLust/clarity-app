@@ -1,0 +1,5 @@
+views:
+  - type: map
+    name: Carte
+    lat: note.lat
+    lng: note.lng

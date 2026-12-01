@@ -1,0 +1,6 @@
+views:
+  - type: table
+    name: Imbrique
+    extra:
+      deep:
+        value: [1, 2, 3]

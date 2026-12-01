@@ -1,0 +1,7 @@
+views:
+  - type: table
+    name: Tri
+    sort:
+      - property: file.name
+        direction: ASC
+    limit: 10
