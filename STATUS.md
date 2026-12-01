@@ -17,4 +17,6 @@ Phase courante : 0 (prototypes de risque). Aucune tâche de phase 0 exécutée.
 - Corpus de tests réels fourni par l'utilisateur : non.
 
 ## Prochaine action
-Phase 0, P0-1 : prototype OAuth GitHub + fonction Vercel (Hobby). Création de ressources externes soumise à confirmation.
+P0-1 réussi (2026-12-01) : connexion GitHub OAuth sur https://clarity-app-gilt.vercel.app, `/api/me` renvoie le login autorisé. Limite : le refus d'un autre compte n'est pas encore testé en conditions réelles.
+
+Prochaine action : P0-2 (commit de 30 fichiers via Git Data API sur clarity-vault). Création de ressources externes soumise à confirmation.
