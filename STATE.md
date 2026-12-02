@@ -14,20 +14,7 @@ Contraintes : PROMPT_MAITRE §4 (validation avant dépendance/stack ; décisions
 | P1-a | Vite + React + TS + Tailwind, HashRouter, build | testé | `npm run build` OK ; `npm run typecheck` OK |
 | P1-b | Navigation responsive PC (barre latérale) / mobile (barre basse), thème clair/sombre persisté | testé | Playwright pc+mobile : navigation, thème persisté (8/8 e2e) |
 | P1-c | Garde d'authentification (sans session : aucune page métier) ; déconnexion POST uniquement | testé (local, mock /api/me) | e2e « sans session » ; tests/unit/logout.test.mjs (405, cookie expiré). Test réel à faire après déploiement |
-| P2-a | Parseurs Markdown/frontmatter YAML/tags/wikilinks/tâches (moteurs indépendants de React) | restant | |
-| P2-b | Lecture/écriture Markdown sans altération (round-trip) | restant | |
+| P2-a | Parseurs : frontmatter (découpage brut), tags, liens wiki, tâches | partiel | src/core/markdown.ts + tests/unit/markdown.test.ts (12 tests). Parseur YAML en attente de validation de dépendance (alternatives : yaml ISC / js-yaml MIT) |
+| P2-b | Lecture/écriture sans altération (round-trip) | partiel | Lecture+SHA `GET /api/vault/file`, liste `GET /api/vault/tree`, écriture avec baseSha (409 sur conflit, aucun commit) : tests/unit/vault-conflicts.test.mjs. Écriture de note complète et test réel à faire |
 | P2-c | Bases / Canvas aller-retour | restant | |
 | P3 .. P8 | Index, Bases/Canvas natifs, constructeur, sync, PWA, validation | restant | |
-
-## Verification history
-- Run 1 : npm test (node:test 6 + vitest 6 = 12 unitaires), npm run typecheck, npx playwright test (8/8 : pc + mobile). Commande e2e : `npm run test:e2e`.
-- Limite : Playwright mocke /api/me ; la session réelle reste à vérifier sur Vercel.
-
-## Open blockers
-- Ajout de dépendances React/Vite/Tailwind/Vitest : validation requise par PROMPT_MAITRE §4 (stack déjà retenue dans ARCHITECTURE.md ; licences MIT à confirmer).
-
-## Next action
-Phase 1 : commit + push puis contrôle réel de la session sur Vercel. Phase 2 : parseurs Markdown/YAML/wikilinks/tâches (moteurs indépendants de React).
-
-## Lessons
-(vide)
